@@ -94,7 +94,7 @@
 
     const labels = $$("[data-lang-toggle]");
     labels.forEach(button => {
-      button.textContent = language === "fr" ? "EN" : "FR";
+      button.innerHTML = language === "fr" ? '<svg viewBox="0 0 60 30" aria-hidden="true" focusable="false"><rect width="60" height="30" fill="#012169"/><path d="M0 0L60 30M60 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0L60 30M60 0L0 30" stroke="#C8102E" stroke-width="2.5"/><path d="M30 0V30M0 15H60" stroke="#fff" stroke-width="10"/><path d="M30 0V30M0 15H60" stroke="#C8102E" stroke-width="6"/></svg>' : '<svg viewBox="0 0 30 20" aria-hidden="true" focusable="false"><rect width="10" height="20" fill="#002654"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#ED2939"/></svg>';
       button.setAttribute("aria-label", language === "fr" ? "Switch to English" : "Passer en français");
       button.setAttribute("title", language === "fr" ? "Switch to English" : "Passer en français");
     });
